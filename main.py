@@ -13,6 +13,8 @@ import sys
 
 PNG_MAGIC = b"\x89PNG\r\n\x1a\n"
 IHDR_TAG = b"IHDR"
+IEND_TAG = b"IEND"
+IEND_TRAILER_BYTES = 12
 BYTE_CAP = 1 << 20
 DIM_CAP = 1024
 
@@ -29,6 +31,22 @@ def read_ihdr(data):
         fail("missing IHDR chunk")
     width, height = struct.unpack(">II", data[16:24])
     return int(width), int(height)
+
+
+def check_iend_trailer(path):
+    size = os.path.getsize(path)
+    if size < IEND_TRAILER_BYTES:
+        fail(f"file is {size} bytes, too short to hold an IEND trailer")
+    with open(path, "rb") as fh:
+        fh.seek(-IEND_TRAILER_BYTES, os.SEEK_END)
+        trailer = fh.read(IEND_TRAILER_BYTES)
+    if len(trailer) != IEND_TRAILER_BYTES:
+        fail("could not read the trailing 12 bytes of the PNG")
+    length = struct.unpack(">I", trailer[:4])[0]
+    if length != 0:
+        fail(f"IEND chunk declares length {length}, expected 0")
+    if trailer[4:8] != IEND_TAG:
+        fail("PNG does not end with an IEND chunk")
 
 
 def digest_of(path):
@@ -55,6 +73,7 @@ def run():
         fail(f"entry.png is {nbytes} bytes, cap is {BYTE_CAP}")
     if width > DIM_CAP or height > DIM_CAP:
         fail(f"entry.png is {width}x{height}, cap is {DIM_CAP}x{DIM_CAP}")
+    check_iend_trailer(src)
 
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or os.path.join(here, "out")
     os.makedirs(out_dir, exist_ok=True)
@@ -79,6 +98,8 @@ def run():
         "height": height,
         "bytes": nbytes,
         "sha256": digest_of(dst),
+        "iend": True,
+        "trailer_bytes": IEND_TRAILER_BYTES,
     }))
 
 
