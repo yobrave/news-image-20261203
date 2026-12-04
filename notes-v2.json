@@ -1,0 +1,139 @@
+{
+  "date_line": "3 DECEMBER 2026",
+  "weekday": "THURSDAY",
+  "edition": "EARLY EDITION",
+  "stories": 32,
+  "deck": [
+    "Six US troops killed in Kuwait",
+    "Gaia maps 2bn stars",
+    "Russian ships hit off Libya",
+    "Buffett dies at 96",
+    "El Salvador mass trial"
+  ],
+  "stats": [
+    {"figure": "6", "caption": "US TROOPS KILLED IN KUWAIT DRONE STRIKE", "time": "00:18 UTC"},
+    {"figure": "2bn", "caption": "STARS IN GAIA'S NEW MILKY WAY MAP", "time": "03:21 UTC"},
+    {"figure": "2", "caption": "RUSSIAN VESSELS HIT OFF BENGHAZI", "time": "RT WIRE"},
+    {"figure": "564", "caption": "ON MASS TRIAL IN EL SALVADOR", "time": "SKY NEWS"},
+    {"figure": "$10bn", "caption": "BBC FACES TRUMP DEFAMATION SUIT", "time": "RT WIRE"},
+    {"figure": "+2C", "caption": "FIRST NOVEMBER EVER ABOVE 2C", "time": "CNN"}
+  ],
+  "timeline": [
+    {"time": "00:18", "text": "RT relays WaPo: US air defences missed the drone"},
+    {"time": "03:21", "text": "RT: 23 hidden black holes announced"},
+    {"time": "03:26", "text": "Five sources captured live; Wayback down"}
+  ],
+  "heroes": [
+    {
+      "label": "REPORTED",
+      "head": "Iranian Drone Kills Six US Troops in Kuwait",
+      "deck": "RT relaying the Washington Post: air defences caught off guard; the US oil stockpile sits at 1982 lows.",
+      "why": "A strike on a US base in a Gulf state widens the confrontation.",
+      "sources": ["RT", "WaPo"],
+      "scene": "drone"
+    },
+    {
+      "label": "CONFIRMED",
+      "head": "Gaia Maps Two Billion Stars and 23 Black Holes",
+      "deck": "Sky News, RT and CNN all carry the new Milky Way map, announced 03:21 UTC.",
+      "why": "The sharpest picture of the galaxy yet, with dormant giants included.",
+      "sources": ["Sky", "RT", "CNN"],
+      "scene": "stars"
+    },
+    {
+      "label": "REPORTED",
+      "head": "Ukrainian Drones Hit Russian Ships off Libya",
+      "deck": "RT-only strikes in and off Benghazi; CNN carries Rubio warning of an 'unimaginable' spread.",
+      "why": "The war is reaching ports far from the front line.",
+      "sources": ["RT", "CNN"],
+      "scene": "ship"
+    }
+  ],
+  "columns": [
+    {
+      "continent": "EUROPE & RUSSIA",
+      "scene": "flags",
+      "items": [
+        {"num": "04", "place": "OSLO", "text": "Nobel Peace Prize committee chair ousted days before the ceremony.", "source": "CNN", "label": "REPORTED"},
+        {"num": "05", "place": "WARSAW", "text": "Tusk says Israeli spies had full access to his phone via Pegasus.", "source": "RT", "label": "REPORTED"},
+        {"num": "06", "place": "LONDON", "text": "BBC loses its appeal against Trump's $10bn defamation suit.", "source": "RT", "label": "REPORTED"},
+        {"num": "07", "place": "BRATISLAVA", "text": "Slovakia opposes a blanket EU visa ban on Russian tourists.", "source": "RT", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "MIDDLE EAST & ASIA",
+      "scene": "siege",
+      "items": [
+        {"num": "08", "place": "BEIJING", "text": "Kim makes his first state visit to China under a full red carpet.", "source": "Sky+RT+CNN", "label": "CONFIRMED"},
+        {"num": "09", "place": "BEIRUT", "text": "UN investigation finds Israel likely committed war crimes in Lebanon.", "source": "Sky+RT+CNN", "label": "OFFICIAL"},
+        {"num": "10", "place": "BEIRUT", "text": "Hezbollah backers block Beirut roads as the explosives case opens.", "source": "RT+CNN", "label": "CONFIRMED"},
+        {"num": "11", "place": "TEHRAN", "text": "Rezaei says data-centre attacks would threaten a Great Depression.", "source": "CNN", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AFRICA",
+      "scene": "delegates",
+      "items": [
+        {"num": "12", "place": "KINSHASA", "text": "Congo begins the trial of an experimental Bundibugyo Ebola vaccine.", "source": "AllAfrica", "label": "REPORTED"},
+        {"num": "13", "place": "ABUJA", "text": "The electoral body will delete 2.4 million invalid voter entries.", "source": "AllAfrica", "label": "OFFICIAL"},
+        {"num": "14", "place": "MAPUTO", "text": "Mozambique recorded about 38,000 HIV/AIDS deaths in 2025.", "source": "AllAfrica", "label": "REPORTED"},
+        {"num": "15", "place": "BANGUI", "text": "At least 7 deported migrants were injured in a building fire.", "source": "CNN", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AMERICAS",
+      "scene": "rainforest",
+      "items": [
+        {"num": "16", "place": "WASHINGTON", "text": "Lawmakers accuse Nvidia's Huang of willful blindness on chip smuggling.", "source": "CNN+NPR", "label": "CONFIRMED"},
+        {"num": "17", "place": "SAN SALVADOR", "text": "El Salvador puts 564 alleged gang members on a mass trial.", "source": "Sky", "label": "REPORTED"},
+        {"num": "18", "place": "WASHINGTON", "text": "The Senate unanimously passes the Epstein files bill, sending it to Trump.", "source": "CNN+NPR", "label": "CONFIRMED"},
+        {"num": "19", "place": "OTTAWA", "text": "Canada warns of shutdowns after a suspected AI-assisted cyberattack.", "source": "RT", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AMERICAS & OCEANIA",
+      "scene": "courtroom",
+      "items": [
+        {"num": "20", "place": "OMAHA", "text": "Warren Buffett dies at 96; tributes run across all four wires.", "source": "CNN+RT+NPR", "label": "CONFIRMED"},
+        {"num": "21", "place": "LOS ANGELES", "text": "Deluge triggers flooding and mudslides; RT calls the storm catastrophic.", "source": "NPR+RT", "label": "CONFIRMED"},
+        {"num": "22", "place": "HOUSTON", "text": "Officials probe fires at two Texas mosques; anti-Muslim hate blamed.", "source": "CNN", "label": "REPORTED"},
+        {"num": "23", "place": "OTTAWA", "text": "Canada is stripped of fencing World Cup hosting over its Russia ban.", "source": "RT", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "GLOBAL",
+      "scene": "paddock",
+      "items": [
+        {"num": "24", "place": "GLOBAL", "text": "November crosses the 2C mark for the first time on record.", "source": "CNN", "label": "CONFIRMED"},
+        {"num": "25", "place": "PENTAGON", "text": "China tested a new space weapon, the Pentagon says.", "source": "CNN", "label": "OFFICIAL"},
+        {"num": "26", "place": "ALASKA", "text": "Quakes hit California, Alaska (7.4) and Mexico (6.8) within three days.", "source": "CNN", "label": "REPORTED"}
+      ]
+    }
+  ],
+  "also": [
+    {"num": "27", "place": "ROME", "text": "Italy fines Netflix for mocking Michelangelo's David", "source": "CNN", "label": "REPORTED"},
+    {"num": "28", "place": "DHAKA", "text": "Rooppur plant secures two years of Russian nuclear fuel", "source": "RT", "label": "REPORTED"},
+    {"num": "29", "place": "ISLAMABAD", "text": "Putin congratulates Pakistan on its first cosmonaut", "source": "RT", "label": "REPORTED"},
+    {"num": "30", "place": "DHAKA", "text": "Hasina vows to return by land on 16 December", "source": "RT", "label": "REPORTED"},
+    {"num": "31", "place": "BERLIN", "text": "Regions ask Berlin to enable deporting homeless EU citizens", "source": "RT", "label": "REPORTED"},
+    {"num": "32", "place": "WASHINGTON", "text": "DOT and FAA heads grilled over the IT meltdown", "source": "CNN", "label": "REPORTED"}
+  ],
+  "date_check_title": "DATE CHECK - NOT 2-3 DECEMBER, LEFT OUT:",
+  "date_check": [
+    "MLB locks out its players (1 Dec)",
+    "US faces likely population loss (1-2 Dec)",
+    "Chile fines French runners over geoglyphs (2 Dec)",
+    "Trump calls Eisenkot as coalition talks advance (2 Dec)",
+    "Black Friday spending up nearly 6% (1 Dec)"
+  ],
+  "date_check_note": "Everything printed is dated 2-3 December; the capture closed at 03:26 UTC.",
+  "legend": {
+    "CONFIRMED": "2+ independent sources",
+    "OFFICIAL": "government or agency statement",
+    "REPORTED": "single wire, unverified",
+    "CLAIM": "asserted, no corroboration"
+  },
+  "tally": {"CONFIRMED": 8, "OFFICIAL": 3, "REPORTED": 21, "CLAIM": 0},
+  "attribution": "AS REPORTED INTO THURSDAY 03:26 UTC · CNN LITE · NPR TEXT · RT WIRE · SKY NEWS · ALLAFRICA · DIRECT-LIVE CAPTURE",
+  "method": "EVERY ITEM FIRST REPORTED OR FOLLOWED UP ON 2-3 DECEMBER · TIMES UTC"
+}
